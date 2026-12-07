@@ -301,9 +301,8 @@
     color: var(--ql-white);
   }
   :focus-visible {
-    outline: none;
-    box-shadow: 0 0 0 4px color-mix(in srgb, var(--ql-violet) 25%, transparent);
-    border-radius: 8px;
+    outline: 2px solid var(--ql-violet);
+    outline-offset: 3px;
   }
 }
 
