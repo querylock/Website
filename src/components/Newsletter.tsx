@@ -51,6 +51,7 @@ export default function Newsletter() {
             {done ? (
               <div className="flex items-center gap-3 rounded-[14px] border border-white/[0.28] bg-white/[0.14] p-[18px] px-[22px] [font-family:var(--font-display)] font-bold text-white">
                 <svg
+                  aria-hidden={true}
                   width="22"
                   height="22"
                   viewBox="0 0 24 24"

@@ -63,6 +63,7 @@ export default function Nav({ active = "home" }: NavProps) {
               >
                 {open ? (
                   <svg
+                    aria-hidden={true}
                     width="18"
                     height="18"
                     viewBox="0 0 24 24"
@@ -74,6 +75,7 @@ export default function Nav({ active = "home" }: NavProps) {
                   </svg>
                 ) : (
                   <svg
+                    aria-hidden={true}
                     width="18"
                     height="18"
                     viewBox="0 0 24 24"
