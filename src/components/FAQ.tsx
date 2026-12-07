@@ -89,7 +89,7 @@ export default function FAQ() {
         <div style={{ maxWidth: 820, margin: "0 auto" }}>
           {/* Tab switcher */}
           <div
-            className="mx-auto mb-7 flex w-full max-w-[430px] items-center justify-center gap-[6px] rounded-full border border-[var(--border)] bg-[var(--ql-ink-50)] p-[6px] [@media(max-width:480px)]:rounded-[18px]"
+            className="mx-auto mb-10 mt-2 flex w-full max-w-[430px] items-center justify-center gap-[8px] rounded-full border border-[var(--border)] bg-[var(--ql-ink-50)] p-[7px] [@media(max-width:480px)]:rounded-[18px]"
             role="tablist"
             aria-label="FAQ categories"
           >
@@ -137,13 +137,14 @@ export default function FAQ() {
                     className={[
                       "overflow-hidden rounded-[18px] border bg-white",
                       "[transition:border-color_var(--dur-fast)_var(--ease-out),box-shadow_var(--dur-fast)_var(--ease-out)]",
+                      "has-[:focus-visible]:ring-2 has-[:focus-visible]:ring-[var(--ql-violet)] has-[:focus-visible]:border-[var(--ql-violet)]",
                       isOpen
                         ? "border-[var(--ql-lavender-400)] shadow-[0_8px_24px_color-mix(in_srgb,var(--ql-deep-purple)_8%,transparent)]"
                         : "border-[var(--border)]",
                     ].join(" ")}
                   >
                     <button
-                      className="flex w-full cursor-pointer items-center justify-between gap-4 bg-transparent px-6 py-[22px] text-left [font-family:var(--font-display)] text-[17px] font-bold tracking-[-0.005em] text-[var(--ql-deep-purple)]"
+                      className="flex w-full cursor-pointer items-center justify-between gap-4 bg-transparent px-6 py-[22px] text-left [font-family:var(--font-display)] text-[17px] font-bold tracking-[-0.005em] text-[var(--ql-deep-purple)] hover:bg-[color-mix(in_srgb,var(--ql-violet)_5%,transparent)] focus-visible:outline-none"
                       onClick={() => toggleItem(group, i)}
                       aria-expanded={isOpen}
                     >

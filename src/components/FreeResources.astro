@@ -66,8 +66,8 @@ for (let i = 0; i < 100; i++) {
 }
 
 const icons: Record<PanelItem["icon"], string> = {
-  guide: `<svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 4h11a4 4 0 014 4v12H8a4 4 0 01-4-4V4z"/><path d="M4 16a4 4 0 014-4h11"/></svg>`,
-  catalog: `<svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="3" width="7" height="7" rx="1.5"/><rect x="14" y="3" width="7" height="7" rx="1.5"/><rect x="3" y="14" width="7" height="7" rx="1.5"/><rect x="14" y="14" width="7" height="7" rx="1.5"/></svg>`,
+  guide: `<svg aria-hidden="true" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 4h11a4 4 0 014 4v12H8a4 4 0 01-4-4V4z"/><path d="M4 16a4 4 0 014-4h11"/></svg>`,
+  catalog: `<svg aria-hidden="true" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="3" width="7" height="7" rx="1.5"/><rect x="14" y="3" width="7" height="7" rx="1.5"/><rect x="3" y="14" width="7" height="7" rx="1.5"/><rect x="14" y="14" width="7" height="7" rx="1.5"/></svg>`,
 };
 ---
 
@@ -76,13 +76,13 @@ const icons: Record<PanelItem["icon"], string> = {
     <svg width="100%" height="100%" viewBox="0 0 1400 720" preserveAspectRatio="xMidYMid slice">
       {
         patternCells.map((c, i) => (
-          <rect key={i} x={c.x} y={c.y} width={c.sz} height={c.sz} fill={c.color} />
+          <rect x={c.x} y={c.y} width={c.sz} height={c.sz} fill={c.color} />
         ))
       }
     </svg>
   </div>
   <div class="container" style="position:relative">
-    <div class="mx-auto mb-14 flex max-w-[760px] flex-col items-center gap-4 text-center">
+    <div class="mx-auto mb-14 flex max-w-190 flex-col items-center gap-4 text-center">
       <span class="eyebrow" style="color:var(--ql-lavender-200)">Guides for Everyone </span>
       <h2
         class="text-[clamp(32px,4.6vw,52px)] leading-[1.05] font-extrabold tracking-[-0.02em] text-balance"
@@ -116,6 +116,7 @@ const icons: Record<PanelItem["icon"], string> = {
               <div class="free-item-title">{item.title}</div>
             </div>
             <svg
+              aria-hidden="true"
               class="free-item-arrow"
               width="18"
               height="18"
@@ -203,7 +204,7 @@ const icons: Record<PanelItem["icon"], string> = {
     min-width: 0;
   }
   .free-item-label {
-    font-family: var(--font-display);
+    font-family: var(--font-display), serif;
     font-weight: 700;
     font-size: 11px;
     letter-spacing: 0.14em;

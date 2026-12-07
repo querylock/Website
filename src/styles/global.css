@@ -210,6 +210,7 @@
   }
   html {
     color-scheme: light;
+    scrollbar-gutter: stable;
   }
   img,
   svg {
@@ -300,9 +301,8 @@
     color: var(--ql-white);
   }
   :focus-visible {
-    outline: none;
-    box-shadow: 0 0 0 4px color-mix(in srgb, var(--ql-violet) 25%, transparent);
-    border-radius: 8px;
+    outline: 2px solid var(--ql-violet);
+    outline-offset: 3px;
   }
 }
 
@@ -414,7 +414,7 @@
     box-shadow: 0 16px 36px color-mix(in srgb, var(--ql-violet) 36%, transparent);
   }
   .btn-accent {
-    background: linear-gradient(135deg, var(--ql-violet) 0%, var(--ql-magenta) 100%);
+    background: linear-gradient(135deg, var(--ql-violet) 0%, color-mix(in srgb, var(--ql-magenta) 68%, black) 100%);
     color: var(--ql-white);
     box-shadow: 0 8px 24px color-mix(in srgb, var(--ql-violet) 24%, transparent);
   }
