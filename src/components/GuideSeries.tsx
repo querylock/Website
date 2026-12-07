@@ -7,6 +7,7 @@ function SeriesGlyph({ category }: { category: Series["category"] }) {
   if (category === "fundamentals") {
     return (
       <svg
+        aria-hidden={true}
         width="20"
         height="20"
         viewBox="0 0 24 24"
@@ -22,6 +23,7 @@ function SeriesGlyph({ category }: { category: Series["category"] }) {
   if (category === "ai") {
     return (
       <svg
+        aria-hidden={true}
         width="20"
         height="20"
         viewBox="0 0 24 24"

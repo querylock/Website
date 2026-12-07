@@ -39,9 +39,9 @@ for (let i = 0; i < 40; i++) {
 }
 
 const glyphs: Record<string, string> = {
-  ai: `<svg width="64" height="64" viewBox="0 0 64 64" fill="none" stroke="currentColor" stroke-width="2"><circle cx="32" cy="32" r="8"/><circle cx="14" cy="18" r="4"/><circle cx="50" cy="18" r="4"/><circle cx="14" cy="46" r="4"/><circle cx="50" cy="46" r="4"/><path d="M18 20l10 9M46 20l-10 9M18 44l10-9M46 44l-10-9"/></svg>`,
-  lock: `<svg width="64" height="64" viewBox="0 0 64 64" fill="none" stroke="currentColor" stroke-width="2"><rect x="14" y="28" width="36" height="26" rx="4"/><path d="M22 28v-8a10 10 0 0120 0v8"/><circle cx="32" cy="40" r="3" fill="currentColor" stroke="none"/></svg>`,
-  cloud: `<svg width="68" height="68" viewBox="0 0 64 64" fill="none" stroke="currentColor" stroke-width="2"><path d="M48 42a10 10 0 000-20 14 14 0 00-27-2A10 10 0 1014 42z"/></svg>`,
+  ai: `<svg aria-hidden="true" width="64" height="64" viewBox="0 0 64 64" fill="none" stroke="currentColor" stroke-width="2"><circle cx="32" cy="32" r="8"/><circle cx="14" cy="18" r="4"/><circle cx="50" cy="18" r="4"/><circle cx="14" cy="46" r="4"/><circle cx="50" cy="46" r="4"/><path d="M18 20l10 9M46 20l-10 9M18 44l10-9M46 44l-10-9"/></svg>`,
+  lock: `<svg aria-hidden="true" width="64" height="64" viewBox="0 0 64 64" fill="none" stroke="currentColor" stroke-width="2"><rect x="14" y="28" width="36" height="26" rx="4"/><path d="M22 28v-8a10 10 0 0120 0v8"/><circle cx="32" cy="40" r="3" fill="currentColor" stroke="none"/></svg>`,
+  cloud: `<svg aria-hidden="true" width="68" height="68" viewBox="0 0 64 64" fill="none" stroke="currentColor" stroke-width="2"><path d="M48 42a10 10 0 000-20 14 14 0 00-27-2A10 10 0 1014 42z"/></svg>`,
 };
 ---
 
@@ -65,6 +65,7 @@ const glyphs: Record<string, string> = {
           <a href="#" class="blog-card">
             <div class={`blog-cover ${p.cover}`}>
               <svg
+                aria-hidden="true"
                 class="pattern"
                 viewBox="0 0 600 380"
                 preserveAspectRatio="xMidYMid slice"
