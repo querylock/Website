@@ -76,7 +76,7 @@ const icons: Record<PanelItem["icon"], string> = {
     <svg width="100%" height="100%" viewBox="0 0 1400 720" preserveAspectRatio="xMidYMid slice">
       {
         patternCells.map((c, i) => (
-          <rect key={i} x={c.x} y={c.y} width={c.sz} height={c.sz} fill={c.color} />
+          <rect x={c.x} y={c.y} width={c.sz} height={c.sz} fill={c.color} />
         ))
       }
     </svg>
